@@ -1,0 +1,50 @@
+[
+  {
+    "month": "Jan",
+    "sales": 896105,
+    "transactions": 154,
+    "boxesShipped": 27535
+  },
+  {
+    "month": "Feb",
+    "sales": 699377,
+    "transactions": 110,
+    "boxesShipped": 18015
+  },
+  {
+    "month": "Mar",
+    "sales": 749483,
+    "transactions": 131,
+    "boxesShipped": 19561
+  },
+  {
+    "month": "Apr",
+    "sales": 674051,
+    "transactions": 118,
+    "boxesShipped": 21003
+  },
+  {
+    "month": "May",
+    "sales": 752892,
+    "transactions": 135,
+    "boxesShipped": 21856
+  },
+  {
+    "month": "Jun",
+    "sales": 865144,
+    "transactions": 163,
+    "boxesShipped": 26260
+  },
+  {
+    "month": "Jul",
+    "sales": 803425,
+    "transactions": 149,
+    "boxesShipped": 22876
+  },
+  {
+    "month": "Aug",
+    "sales": 743148,
+    "transactions": 134,
+    "boxesShipped": 19901
+  }
+]
